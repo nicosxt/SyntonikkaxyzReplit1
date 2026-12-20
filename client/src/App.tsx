@@ -23,10 +23,12 @@ const Info = lazy(() => import("@/pages/Info"));
 const Resume = lazy(() => import("@/pages/Resume"));
 const PlatformerPage = lazy(() => import("@/pages/PlatformerPage"));
 const JoyCon2026 = lazy(() => import("@/pages/JoyCon2026"));
+const Projects = lazy(() => import("@/pages/Projects"));
+const Gardyn = lazy(() => import("@/pages/Gardyn"));
 
 function Router() {
   const [location] = useLocation();
-  const hasLanding = ["/", "/playground", "/info"].includes(location);
+  const hasLanding = ["/", "/projects", "/playground", "/info"].includes(location);
 
   return (
     <div
@@ -64,6 +66,7 @@ function Router() {
             <Route path="/case-studies/:id" component={BrandingCaseStudy} />
             <Route path="/services" component={Services} />
             <Route path="/galleries/:id" component={GalleryDetail} />
+            <Route path="/projects" component={Projects} />
             <Route path="/playground" component={Galleries} />
             <Route path="/galleries"><Redirect to="/playground" /></Route>
             <Route path="/games/reel2023"><Redirect to="/videos/game-reel-2023" /></Route>
@@ -91,6 +94,9 @@ function Router() {
 
 export default function App() {
   const [location] = useLocation();
+  if (location.replace(/\/$/, "") === "/gramarcyhydroponics") {
+    return <Suspense fallback={<div style={{height:"100dvh",background:"#354969"}} />}><Gardyn /></Suspense>;
+  }
   // JoyCon is a standalone fullscreen experience: no site nav or sky background.
   // The old address still works and forwards to the new one.
   if (location === "/joycon2026") return <Redirect to="/joycon2027" replace />;

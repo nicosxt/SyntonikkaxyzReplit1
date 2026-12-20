@@ -1,0 +1,56 @@
+{
+  "title": "Gramarcy Garden",
+  "updated": "2026-12-19",
+  "units": "centimeters (approximate, estimated from photos)",
+  "axes": "x to the right when facing the window from the room, y up, z toward the room. Origin is the floor at the center of the Gardyn tank. The window wall is at z = -40.",
+  "notes": [
+    "Gardyn Home: 3 columns, 10 slots each, slot 1 at the top. Slots alternate sides going down: odd slots lean to the right (+x), even slots lean to the left (-x), both angled toward the room.",
+    "Pod contents are as Nico described them on Dec 19, 2026. Slots marked planned are empty now and are where the new seedlings go once they sprout.",
+    "Sizes and positions are estimates for a believable layout, not measurements."
+  ],
+  "room": [
+    {"id": "ledge", "name": "Window ledge", "shape": "box", "center": [0, 6, -22], "size": [95, 12, 36], "color": "#f2f0ea"},
+    {"id": "window", "name": "Window", "shape": "plane", "center": [0, 120, -40], "size": [92, 200], "color": "#1d2a3a"},
+    {"id": "radiator", "name": "Radiator cover", "shape": "box", "center": [-80, 40, -22], "size": [62, 80, 30], "color": "#efede6"},
+    {"id": "fridge", "name": "Fridge", "shape": "box", "center": [-160, 90, -5], "size": [90, 180, 75], "color": "#b9bcc0"},
+    {"id": "pothos", "name": "Pothos (houseplant)", "shape": "pot", "center": [40, 12, -30], "size": [14, 12, 14], "color": "#c99a2e"}
+  ],
+  "gardyn": {
+    "tank": {"center": [0, 27, -20], "size": [70, 30, 28], "color": "#f4efe9", "lid_color": "#5b3a26", "lid_top_y": 42},
+    "light_bars": [
+      {"x": -34, "z": -6, "from_y": 12, "to_y": 196, "color": "#2b2b30"},
+      {"x": 34, "z": -6, "from_y": 12, "to_y": 196, "color": "#2b2b30"}
+    ],
+    "columns": [
+      {"id": "L", "name": "Left column", "x": -21, "z": -20, "from_y": 42, "to_y": 192},
+      {"id": "C", "name": "Center column", "x": 0, "z": -20, "from_y": 42, "to_y": 192},
+      {"id": "R", "name": "Right column", "x": 21, "z": -20, "from_y": 42, "to_y": 192}
+    ],
+    "slot_height": {"slot_1_y": 180, "step": -13.5}
+  },
+  "pods": [
+    {"column": "L", "slot": 1, "plant": "Green Tatsoi", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "L", "slot": 2, "plant": "Green Mustard", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "L", "slot": 3, "plant": "Arugula", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "L", "slot": 4, "plant": "Elephant Dill", "status": "planned", "note": "Moves here from the dill and celery container once it sprouts"},
+    {"column": "L", "slot": 5, "plant": "Cilantro", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "C", "slot": 1, "plant": "Swiss Chard", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "C", "slot": 2, "plant": "Muir Lettuce", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "C", "slot": 3, "plant": "Micro Tom tomato", "status": "planned", "note": "Brightest open slot. Moves here from the fridge container once it sprouts"},
+    {"column": "C", "slot": 4, "plant": "Green Bok Choy", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "C", "slot": 5, "plant": "Purple Bok Choy", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "C", "slot": 6, "plant": "Alexandria Alpine strawberry", "status": "planned", "note": "Moves here once the greens are established"},
+    {"column": "R", "slot": 1, "plant": "Green Tatsoi", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "R", "slot": 2, "plant": "Green Mustard", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "R", "slot": 3, "plant": "Arugula", "status": "sprouting", "sown": "2026-12-12"},
+    {"column": "R", "slot": 4, "plant": "Chinese White Celery", "status": "planned", "note": "Moves here from the dill and celery container once it sprouts"},
+    {"column": "R", "slot": 5, "plant": "Chives", "status": "sprouting", "sown": "2026-12-12"}
+  ],
+  "empty_slots_note": "Every slot not listed in pods is empty and capped.",
+  "germination": [
+    {"id": "dill-celery", "name": "Dill and celery container", "plants": ["Elephant Dill", "Chinese White Celery"], "sown": "2026-12-19", "where": "On the Gardyn lid, front left", "shape": "round_tub", "center": [-12, 45, -9], "size": [22, 6, 22], "color": "#1b1b1f", "cover": "plastic wrap", "light": "needs light to sprout", "expected": "dill about 1 to 2 weeks, celery 2 to 3 weeks", "photo": "img/dill-celery.jpg"},
+    {"id": "strawberry", "name": "Strawberry cup", "plants": ["Alexandria Alpine strawberry"], "sown": "2026-12-19", "where": "On the window ledge, left of the tank, by the radiator", "shape": "cup", "center": [-40, 16, -28], "size": [10, 8, 10], "color": "#e9e6df", "cover": "plastic wrap", "light": "some light helps", "expected": "2 to 6 weeks", "photo": "img/strawberry-cup.jpg"},
+    {"id": "microtom", "name": "Micro Tom container", "plants": ["Micro Tom tomato"], "sown": "2026-12-19", "where": "On top of the fridge", "shape": "box", "center": [-170, 184, -15], "size": [15, 9, 11], "color": "#dfe8ec", "cover": "clear lid", "light": "sprouts with or without light", "expected": "about 1 week", "photo": "img/microtom.jpg"}
+  ],
+  "photos": {"tower": "img/tower.jpg", "room": "img/room.jpg", "fridge_top": "img/fridge-top.jpg", "strawberry_seeds": "img/strawberry-seeds.jpg", "seed_packets": "img/seed-packets.jpg"}
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Secrete Manhattan Loft · Syntonikka</title>
+<style>
+@font-face{font-family:Montreal;src:url(/fonts/PPNeueMontreal-Book_1750356433738.otf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;--ease:cubic-bezier(.23,1,.32,1);--edge:clamp(18px,3.4vw,68px);background:#7499b9 url(/gramarcy/sky.webp) center/cover;color:white;font:16px Montreal,Arial,sans-serif;height:100dvh;overflow:hidden;text-shadow:0 1px 5px #22345444}
+body:before,body:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,#233659c0,transparent 37%,transparent 62%,#2336599c),linear-gradient(0deg,#22345488,transparent 27%),#7499b94d}
+body:after{background:linear-gradient(90deg,transparent 55%,#23365980);opacity:0;transition:opacity 630ms}body.inspect:after{opacity:1}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+header,aside,nav,section,footer,#status,#reset,#detail{position:absolute;z-index:2}
+header{left:var(--edge);top:5%;pointer-events:none}
+a{color:inherit;text-decoration:none;pointer-events:auto}small,a,footer{font:12px monospace;letter-spacing:.07em;text-transform:uppercase}
+h1{font:normal clamp(34px,3.7vw,62px)/1.12 Georgia,serif;letter-spacing:-.05em;margin:12px 0 7px}
+.glass{background:linear-gradient(130deg,#ffffff27,#afb3cd16),#334a6526;backdrop-filter:blur(10px) saturate(120%);-webkit-backdrop-filter:blur(10px) saturate(120%);border-radius:clamp(22px,2.65vw,46px);box-shadow:inset 0 1px 1px #ffffff52,inset 1px 0 1px #ffffff15,0 8px 25px #242a4b0d;color:white;text-shadow:0 1px 5px #22345444}
+aside{right:var(--edge);top:5%;width:clamp(195px,16vw,265px);padding:20px 24px;background-color:#23365978!important}
+aside small{display:block;margin:4px 0 10px}label{display:flex;align-items:center;justify-content:space-between;cursor:pointer;min-height:44px}
+input{appearance:none;border:1px solid #ffffff66;width:35px;height:21px;border-radius:18px;cursor:pointer;margin:0;background:#23365955;transition:background .45s}
+input:before{content:'';display:block;width:15px;height:15px;margin:2px;background:white;border-radius:50%;transition:transform .51s var(--ease)}
+input:checked{background:#fff5eb}input:checked:before{background:#344962;transform:translateX(14px)}
+button{cursor:pointer;background:none;border:0;color:inherit;font:inherit;text-shadow:inherit;min-height:44px;transition:scale 510ms var(--ease),background-color 495ms,opacity 450ms}
+button:active{scale:.955;transition-duration:255ms}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:4px}
+@media(hover:hover){button:hover{scale:1.025;background-color:#ffffff1c}}
+nav{bottom:4%;left:50%;translate:-50%;display:flex;padding:5px;white-space:nowrap;background-color:#23365988!important}
+nav button,#reset{border-radius:30px;padding:0 18px}button.on{background:#fffbf5;color:#233659;text-shadow:none}
+section{top:28%;left:var(--edge);display:grid;gap:10px;width:clamp(146px,13vw,240px)}
+section button{padding:0;height:min(15dvh,10vw);overflow:hidden;position:relative;border-radius:18px;box-shadow:0 6px 22px #23365926}
+section img{width:100%;height:100%;object-fit:cover}section button span{position:absolute;inset:auto 0 0;text-align:left;padding:26px 14px 10px;background:linear-gradient(transparent,#172036ba);font-size:15px}
+section button span:after{content:'↗';float:right}section button.active{outline:2px solid #fff;outline-offset:3px}
+footer{bottom:5%;left:var(--edge);font-size:11px;max-width:23vw;line-height:1.65}#reset{right:var(--edge);bottom:4.5%}
+#detail{right:var(--edge);bottom:16%;width:clamp(200px,19vw,325px);display:grid;gap:8px;grid-template-columns:1fr 1fr;transition:opacity .42s,transform .42s var(--ease)}
+#detail:not(.show){opacity:0;pointer-events:none;transform:translateY(10px) scale(.98)}
+#detail>*{background-color:#233659a6;border-radius:22px;padding:14px 16px}
+#detail div,#detail button{grid-column:span 2}#detail button{padding:8px}
+h2{font:normal clamp(22px,2vw,36px) Georgia;margin:0;letter-spacing:-.035em}p{font-size:15px;line-height:1.3;margin:6px 0 0}
+#detail strong{font-weight:400;font-size:clamp(14px,1.15vw,20px)}#status{top:48%;left:50%;translate:-50%}
+dialog{background:none;border:none;padding:0;color:white;overflow:visible;max-width:94vw}dialog::backdrop{background:#101829dc;backdrop-filter:blur(14px)}
+dialog img{display:block;max-width:92vw;max-height:78dvh;border-radius:15px;object-fit:contain;margin:auto}
+dialog div{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}dialog button{font-size:22px;width:44px;border-radius:50%}#close{position:absolute;right:10px;top:10px;background:#233659be}
+@keyframes arrive{from{opacity:0;transform:translateY(18px) scale(.965)}to{opacity:1;transform:none}}
+header,section button,aside,nav,dialog[open],#detail.show>*{animation:arrive 780ms var(--ease) backwards}
+section button:first-of-type,#detail.show>:first-child{animation-delay:140ms}section button:nth-of-type(2),#detail.show>:nth-child(2){animation-delay:330ms}section button:nth-of-type(3),#detail.show>:nth-child(3){animation-delay:485ms}nav,#detail.show>button{animation-delay:610ms}
+@media(max-width:1050px),(max-height:700px){footer{display:none}aside{padding:12px 17px;width:160px}label{min-height:36px;font-size:14px}aside small{display:none}section{width:130px}nav button{padding:0 12px}#detail{width:175px}#detail>*{padding:8px}#detail p{display:none}}
+@media(orientation:portrait),(max-width:680px) and (min-height:540px){
+body:before{background:linear-gradient(#233659cc,transparent 32%,transparent 57%,#233659da),#7499b94d}
+header{top:2.4%;left:5%}header a{font-size:10px}h1{font-size:clamp(27px,7.5vw,44px);margin:5px 0}header small{font-size:10px}
+aside{top:2%;right:4%;width:34%;padding:6px 10px;max-width:166px}label{min-height:30px;font-size:13px}input{scale:.88}
+section{display:flex;top:auto;left:5%;bottom:calc(80px + env(safe-area-inset-bottom));width:90%;gap:8px}section small,footer{display:none}section button{height:clamp(59px,10dvh,118px);width:33.33%;border-radius:13px}section button span{font-size:13px;padding:16px 7px 6px}
+nav{bottom:calc(14px + env(safe-area-inset-bottom));width:91%;justify-content:space-between}nav button{font-size:14px;flex:1;padding:0 7px}
+#reset{display:none}#detail{bottom:calc(92px + 10dvh + env(safe-area-inset-bottom));right:5%;width:90%;display:flex;align-items:center;justify-content:center;gap:5px}#detail p,#detail strong{display:none}#detail h2{font-size:19px}#detail div{padding:10px 16px}#detail button{padding:6px 14px}
+}
+@media(orientation:landscape) and (max-height:540px){
+header{top:3%}header a,header small,section small,#detail strong{display:none}h1{font-size:26px}section{top:20%;width:16%;gap:5px}section button{height:19dvh;border-radius:12px}section button span{font-size:12px;padding:12px 8px 5px}aside{top:3%;width:19%;padding:5px 10px}label{min-height:28px;font-size:13px}input{scale:.8}#detail{display:flex;flex-direction:column;width:19%;bottom:17%;text-align:center}#detail h2{font-size:16px}#detail button{font-size:12px;min-height:29px}nav{bottom:2%;padding:3px}nav button,#reset{font-size:13px;min-height:35px;padding:0 8px}}
+body:before{box-shadow:inset 0 0 0 100vmax rgb(19 24 62 / calc(var(--dusk,0)*.8))}
+@media(max-height:440px) and (orientation:landscape){aside label{min-height:24px}#detail{bottom:14%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+@supports not (backdrop-filter:blur(10px)){.glass{background:#233659dc}}
+</style></head>
+<body>
+<header><a href="/">↖ Syntonikka.xyz</a><h1>Our Secrete Manhattan Loft</h1><small>5′11″ × 15′7″ &nbsp; / &nbsp; Loft study</small></header>
+<canvas aria-label="Interactive loft room. Drag to orbit or select a room area." tabindex="0"></canvas><div id="status" role="status">Loading room…</div>
+<section aria-label="Room photographs"><small>Photo studies</small>
+<button><img alt="Loft and workspace" src="/assets/hole-desk.webp"><span>Workspace</span></button>
+<button><img alt="Bed from the landing" src="/assets/hole-bed.webp"><span>Loft bed</span></button>
+<button><img alt="Window seating area" src="/assets/hole-nook.webp"><span>Tea nook</span></button></section>
+<aside class="glass"><small>Layers</small>
+<label>Wall paint<input checked type="checkbox"></label><label>Furniture<input checked type="checkbox"></label>
+<label>Loft<input checked type="checkbox"></label><label>Walls<input checked type="checkbox"></label><label>Window<input checked type="checkbox"></label><label>Night<input type="checkbox"></label></aside>
+<div id="detail" inert></div>
+<nav aria-label="Room views" class="glass"><button>Cutaway</button><button>Plan</button><button>Below loft</button><button>Side</button></nav>
+<footer>Drag to orbit · Scroll to zoom<br>Tap furniture to explore</footer><button class="glass" id="reset">↺ Reset</button>
+<dialog aria-label="Photo study"><button id="close" aria-label="Close photo">×</button><img alt=""><div><button aria-label="Previous photo">←</button><span></span><button aria-label="Next photo">→</button></div></dialog>
+<script type="module" src="/assets/gramarcyhole.js"></script></body></html>

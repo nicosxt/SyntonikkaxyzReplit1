@@ -25,6 +25,8 @@
     }
   ],
   "rewrites": [
+    { "source": "/gramarcy/(.*)", "destination": "/gramarcy/$1" },
+    { "source": "/gramarcyhole", "destination": "/gramarcyhole.html" },
     {
       "source": "/gallery/(.*)",
       "destination": "/gallery/$1"

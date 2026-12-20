@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vercel",
+  "version": "1.0.0",
+  "description": "Vercel for connected accounts: deploy projects, link directories, and diagnose failed deployments through the vercel CLI with confirmation and retry guardrails. Bundles the Vercel connector with the deployments skill.",
+  "author": {
+    "name": "Perplexity"
+  },
+  "keywords": [
+    "vercel",
+    "deploy",
+    "deployments",
+    "hosting",
+    "frontend"
+  ]
+}
