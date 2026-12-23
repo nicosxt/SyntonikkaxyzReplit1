@@ -36,12 +36,12 @@ export default function EdgeCityCaseStudy() {
           <p className="text-gray-600 dark:text-gray-400">{caseStudy.role}</p>
         </div>
 
-        {/* Full width hero image */}
+        {/* Full width cover image */}
         <div className="mb-8">
           <ClickableImage
-            src="/images/case-studies/edge-city/edge2.0-branding.jpg"
-            alt="Edge City branding example"
-            className="bg-white/5 rounded-2xl aspect-video w-full flex items-center justify-center border border-white/10 cursor-pointer hover:bg-white/10 transition-colors"
+            src="/images/case-studies/edge-city/edge-esmeralda-cover.jpg"
+            alt="Edge Esmeralda landing page artwork"
+            className="rounded-2xl aspect-[2998/1628] w-full overflow-hidden cursor-pointer"
           />
         </div>
 
@@ -59,6 +59,20 @@ export default function EdgeCityCaseStudy() {
               <li>• Default Healthy</li>
               <li>• Multi-generational</li>
             </ul>
+          </p>
+        </div>
+
+        {/* Floating island image */}
+        <div className="mb-8">
+          <ClickableImage
+            src="/images/case-studies/edge-city/edge2.0-branding.jpg"
+            alt="Edge City floating island branding"
+            className="bg-white/5 rounded-2xl aspect-video w-full flex items-center justify-center border border-white/10 cursor-pointer hover:bg-white/10 transition-colors"
+          />
+        </div>
+
+        <div className="mb-6">
+          <p className="text-gray-600 dark:text-gray-400">
             Working in this fast-growing start-up, I have to design assets on the fly when demands come in.
             To make sure I can deliver a cohesive brand identity, I started off by exploring visual directions with
             moodboarding and researching the Edge City philosophy. I also worked closely with the team to define a visual direction, and design assets on the fly when demands come in.

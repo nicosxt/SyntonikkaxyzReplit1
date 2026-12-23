@@ -58,8 +58,30 @@ export default function Agartha2026() {
         <p className={`${paragraph} mt-6`}><ExternalLink href="https://www.agartha.one/">Agartha</ExternalLink> is a Solarpunk studio bringing residencies, storytelling, research, art merchandise, and podcasting into one cohesive world.</p>
       </header>
       <div className="space-y-16 md:space-y-24">
-        <section aria-labelledby="residencies-heading">
-          <h2 id="residencies-heading" className={heading}>Residencies</h2>
+        <section aria-labelledby="website-heading">
+          <h2 id="website-heading" className={heading}>The Website</h2>
+          <div className="space-y-5 mb-8">
+            <p className={paragraph}>The visual direction moves beyond the familiar Solarpunk image of pristine cities wrapped in greenery. I wanted a future with character, mystery, and room for the unexpected.</p>
+            <p className={paragraph}>Drawing on planetary evolution and the <ExternalLink href="https://en.wikipedia.org/wiki/Agartha">myth of a hidden subterranean kingdom</ExternalLink>, the identity combines mystical references with whimsical, otherworldly imagery. The result is a world with its own lore and a distinctive sense of wonder.</p>
+          </div>
+          <p className={`${paragraph} mb-8`}>Each section introduces a different sense of wonder. As visitors move deeper into the project, the background shifts from light to dark, echoing nature’s cycles and gradually revealing Agartha’s wider vision.</p>
+          <div className="space-y-8">{assets.website.map((image, index) => artwork(image, websiteDescriptions[index]))}</div>
+        </section>
+        <section aria-labelledby="motion-heading">
+          <h2 id="motion-heading" className={heading}>Motion</h2>
+          <div className="space-y-10"><WebsiteAnimation index={1} /><WebsiteAnimation index={2} /></div>
+        </section>
+        <section aria-labelledby="pitch-heading">
+          <h2 id="pitch-heading" className={heading}>Pitch Deck</h2>
+          <p className={`${paragraph} mb-5`}>The pitch deck translates Agartha’s world into a clear introduction to the project. Mystical imagery, extraterrestrial motifs, and playful details give the presentation a distinctive voice while keeping the vision at its center.</p>
+          <p className={`${paragraph} mb-8`}>See the full PDF <ExternalLink href="https://drive.google.com/file/d/1SYoESmCIn27IDwua9DSY0-p_ZlNeoWDB/view?usp=sharing">on Google Drive</ExternalLink> or download it <a href={`${root}/pitch-deck/agartha-patagonia-pitch.pdf`} download className="underline underline-offset-4">here</a>.</p>
+          <div className="space-y-8">
+            {artwork({ src: `${root}/pitch-deck/agartha-pitch-cover.webp`, width: 2000, height: 1125 }, 'Agartha pitch deck cover — Be One of a Kind')}
+            {[7, 16, 17].map(slide => artwork({ src: `${root}/pitch-deck/agartha-pitch-slide-${slide}.webp`, width: 2000, height: 1125 }, `Agartha pitch deck — slide ${slide}`))}
+          </div>
+        </section>
+        <section aria-labelledby="art-heading">
+          <h2 id="art-heading" className={heading}>Decorative Art</h2>
           <div className="space-y-5 mb-8">
             <p className={paragraph}>By 2026, Agartha had hosted four month-long residencies across three continents, bringing together people from different backgrounds to live intentionally, learn from one another, and form lasting connections with each other and the surrounding landscape.</p>
             <p className={paragraph}>I approached each residency as a world people could inhabit, shaping its narrative, theme, purpose, and visual identity into a distinct shared experience.</p>
@@ -75,29 +97,7 @@ export default function Agartha2026() {
               </figcaption>
             </figure>)}
           </div>
-        </section>
-        <section aria-labelledby="website-heading">
-          <h2 id="website-heading" className={heading}>The Website</h2>
-          <div className="space-y-5 mb-8">
-            <p className={paragraph}>The visual direction moves beyond the familiar Solarpunk image of pristine cities wrapped in greenery. I wanted a future with character, mystery, and room for the unexpected.</p>
-            <p className={paragraph}>Drawing on planetary evolution and the <ExternalLink href="https://en.wikipedia.org/wiki/Agartha">myth of a hidden subterranean kingdom</ExternalLink>, the identity combines mystical references with whimsical, otherworldly imagery. The result is a world with its own lore and a distinctive sense of wonder.</p>
-          </div>
-          <div className="space-y-10"><WebsiteAnimation index={1} /><WebsiteAnimation index={2} /></div>
-          <p className={`${paragraph} my-10`}>Each section introduces a different sense of wonder. As visitors move deeper into the project, the background shifts from light to dark, echoing nature’s cycles and gradually revealing Agartha’s wider vision.</p>
-          <div className="space-y-8">{assets.website.map((image, index) => artwork(image, websiteDescriptions[index]))}</div>
-        </section>
-        <section aria-labelledby="pitch-heading">
-          <h2 id="pitch-heading" className={heading}>Pitch Deck</h2>
-          <p className={`${paragraph} mb-5`}>The pitch deck translates Agartha’s world into a clear introduction to the project. Mystical imagery, extraterrestrial motifs, and playful details give the presentation a distinctive voice while keeping the vision at its center.</p>
-          <p className={`${paragraph} mb-8`}>See the full PDF <ExternalLink href="https://drive.google.com/file/d/1SYoESmCIn27IDwua9DSY0-p_ZlNeoWDB/view?usp=sharing">on Google Drive</ExternalLink> or download it <a href={`${root}/pitch-deck/agartha-patagonia-pitch.pdf`} download className="underline underline-offset-4">here</a>.</p>
-          <div className="space-y-8">
-            {artwork({ src: `${root}/pitch-deck/agartha-pitch-cover.webp`, width: 2000, height: 1125 }, 'Agartha pitch deck cover — Be One of a Kind')}
-            {[7, 16, 17].map(slide => artwork({ src: `${root}/pitch-deck/agartha-pitch-slide-${slide}.webp`, width: 2000, height: 1125 }, `Agartha pitch deck — slide ${slide}`))}
-          </div>
-        </section>
-        <section aria-labelledby="art-heading">
-          <h2 id="art-heading" className={heading}>Decorative Art</h2>
-          <p className={`${paragraph} mb-8`}>These artworks extend Agartha’s identity into physical space. Printed at A3 and displayed throughout the residencies, they brought the project’s imagination into everyday life, setting a shared atmosphere of curiosity, play, and possibility.</p>
+          <p className={`${paragraph} my-10`}>These artworks extend Agartha’s identity into physical space. Printed at A3 and displayed throughout the residencies, they brought the project’s imagination into everyday life, setting a shared atmosphere of curiosity, play, and possibility.</p>
           <div className="grid grid-cols-4 gap-2 md:gap-5 items-start">{assets.posters.map((image, index) => artwork(image, posterDescriptions[index]))}</div>
         </section>
       </div>

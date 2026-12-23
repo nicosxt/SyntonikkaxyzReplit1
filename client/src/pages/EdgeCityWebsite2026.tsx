@@ -58,19 +58,19 @@ export default function EdgeCityWebsite2026() {
         <a href="https://edgecity.live/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 mt-6 text-small underline underline-offset-4">Visit edgecity.live <ArrowUpRight className="w-4 h-4" aria-hidden="true" /></a>
       </header>
       <div className="space-y-16 md:space-y-24">
-        <section aria-labelledby="design-options-heading">
-          <h2 id="design-options-heading" className="text-heading font-light mb-5">Design Options</h2>
-          <p className="w-full text-body text-muted-foreground mb-8">I worked with the team to come up with mockup header images to try out different styles, exploring brutalism, gorpcore, and minimalism designs.</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-10">{designs.options.map(designImage)}</div>
-        </section>
         <section aria-labelledby="animations-heading">
-          <h2 id="animations-heading" className="text-heading font-light mb-5">Animations</h2>
+          <h2 id="animations-heading" className="text-heading font-light mb-5">Landing Page</h2>
           <p className="w-full text-body text-muted-foreground mb-8">Motion connects the different parts of the website into a continuous journey. These studies explore how the opening sky, scrolling introduction, community imagery, and village timeline can unfold over time, balancing a dreamlike atmosphere with clear moments to read and explore.</p>
           <div className="space-y-12">{animations.map(animation => <AnimationPreview key={animation.file} animation={animation} />)}</div>
         </section>
         <section aria-labelledby="final-designs-heading">
           <h2 id="final-designs-heading" className="text-heading font-light mb-8">Final Designs</h2>
           <div className="space-y-10 md:space-y-14">{designs.finals.map(designImage)}</div>
+        </section>
+        <section aria-labelledby="design-options-heading">
+          <h2 id="design-options-heading" className="text-heading font-light mb-5">Design Options</h2>
+          <p className="w-full text-body text-muted-foreground mb-8">I worked with the team to come up with mockup header images to try out different styles, exploring brutalism, gorpcore, and minimalism designs.</p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-10">{designs.options.map(designImage)}</div>
         </section>
       </div>
       <ImageModal isOpen={selected !== null} onClose={() => setSelected(null)} imageSrc={selected?.src} altText={selected?.title} />

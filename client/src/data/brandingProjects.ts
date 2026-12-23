@@ -270,10 +270,10 @@ export const brandingProjects: Record<string, BrandProject> = {
           "The name comes from the dialectic, the practice of finding truth through dialogue and disagreement. The visual world brings classical philosophy into the age of AI: marble thinkers in conversation, Greek columns, and fine geometric lines tracing networks of ideas across a deep blue sky.",
         ],
         images: [
-          wide("final-1.webp", "Dialectica — two philosophers in conversation between columns", 2000, 1087),
-          wide("final-2.webp", "Dialectica — a circle of seated marble thinkers", 2000, 1087),
           wide("final-3.webp", "Dialectica — a classical head breaking into geometric fragments", 2000, 1088),
           wide("final-4.webp", "Dialectica — a marble bust among clouds and columns", 2000, 1125),
+          wide("final-1.webp", "Dialectica — two philosophers in conversation between columns", 2000, 1087),
+          wide("final-2.webp", "Dialectica — a circle of seated marble thinkers", 2000, 1087),
           wide("final-5.webp", "Dialectica — philosophers seated beneath a geometric sky", 2000, 1125),
           wide("final-6.webp", "Dialectica — a thinker resting among glowing clouds", 2000, 1125),
         ],

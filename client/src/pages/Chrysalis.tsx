@@ -68,6 +68,16 @@ export default function Chrysalis() {
         <p className={`${paragraph} mt-5`}>I came up with the idea for Chrysalis together with the Agartha team. As the founder and brand designer of this project, I own the operation end to end: initial ideation, brand positioning & storytelling, copywriting, website design & development, and recruiting.</p>
       </header>
       <div className="space-y-16 md:space-y-24">
+        <section aria-labelledby="website-heading">
+          <h2 id="website-heading" className={heading}>The Website Experience</h2>
+          <p className={`${paragraph} mb-8`}>To express a sense of play, the website is built as a mini game: everything is clickable, interactive, and glowing with a pastel rainbow gradient. Below is the landing page of <ExternalLink href="https://agartha.one/chrysalis">Chrysalis</ExternalLink>.</p>
+          <WebsiteVideo index={0} />
+          <div className="space-y-5 my-10">
+            <p className={paragraph}>The website outline follows the audience’s questions in sequence: What is this? Is it for me? What happens during the program? What might change? Who will support me? What does it cost, and how do I join?</p>
+            <p className={paragraph}>Visual directions were attached to those content needs — for example, circular arrows linking personal transformation and project incubation, an organic chrysalis shape holding a person, a timeline for program rhythms, and a sequence showing metamorphosis. In this approach, visuals explain the experience instead of serving as decoration.</p>
+          </div>
+          <div className="space-y-10"><WebsiteVideo index={1} /><WebsiteVideo index={2} /><WebsiteVideo index={3} /></div>
+        </section>
         <section aria-labelledby="concept-heading">
           <h2 id="concept-heading" className={heading}>Core Concept</h2>
           <p className={`${paragraph} mb-8`}>The core idea is a transformation container that is both nourishing and rigorous: participants bring a project into the world while the work also changes them. The program is meant to combine practical project incubation with personal growth, collective learning, and lasting relationships.</p>
@@ -95,16 +105,6 @@ export default function Chrysalis() {
             <p className={paragraph}>To create a sense of warmth and joy, a feeling Agartha residencies are known for, I used a rainbow gradient throughout the website.</p>
           </div>
           {artwork(assets.gradient, 'Chrysalis color study — a living spectrum of pastel rainbow gradients')}
-          <p className={`${paragraph} my-10`}>To express a sense of play, the website is built as a mini game: everything is clickable, interactive, and glowing with a pastel rainbow gradient. Below is the landing page of <ExternalLink href="https://agartha.one/chrysalis">Chrysalis</ExternalLink>.</p>
-          <WebsiteVideo index={0} />
-        </section>
-        <section aria-labelledby="website-heading">
-          <h2 id="website-heading" className={heading}>The Website Experience</h2>
-          <div className="space-y-5 mb-8">
-            <p className={paragraph}>The website outline follows the audience’s questions in sequence: What is this? Is it for me? What happens during the program? What might change? Who will support me? What does it cost, and how do I join?</p>
-            <p className={paragraph}>Visual directions were attached to those content needs — for example, circular arrows linking personal transformation and project incubation, an organic chrysalis shape holding a person, a timeline for program rhythms, and a sequence showing metamorphosis. In this approach, visuals explain the experience instead of serving as decoration.</p>
-          </div>
-          <div className="space-y-10"><WebsiteVideo index={1} /><WebsiteVideo index={2} /><WebsiteVideo index={3} /></div>
         </section>
         <section aria-labelledby="resources-heading">
           <h2 id="resources-heading" className={heading}>Supporting Documents</h2>
