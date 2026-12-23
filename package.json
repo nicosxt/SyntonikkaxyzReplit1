@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "check": "tsc",
+    "sync:joycon": "node scripts/sync-joycon.mjs",
     "export:joycon": "node scripts/export-joycon/build.mjs"
   },
   "dependencies": {

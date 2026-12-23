@@ -24,7 +24,21 @@
       ]
     }
   ],
+  "redirects": [
+    { "source": "/joycon2027", "destination": "/joycon2027/", "permanent": false },
+    { "source": "/joycon2026", "destination": "/joycon2027/", "permanent": false }
+  ],
   "rewrites": [
+    { "source": "/joycon2027/", "destination": "/joycon2027/index.html" },
+    { "source": "/joycon2027/island/", "destination": "/joycon2027/island/index.html" },
+    { "source": "/joycon2027/weekend", "destination": "/joycon2027/weekend.html" },
+    { "source": "/joycon2027/joy", "destination": "/joycon2027/joy.html" },
+    { "source": "/joycon2027/why", "destination": "/joycon2027/why.html" },
+    { "source": "/joycon2027/community", "destination": "/joycon2027/community.html" },
+    { "source": "/joycon2027/makers", "destination": "/joycon2027/makers.html" },
+    { "source": "/joycon2027/pack", "destination": "/joycon2027/pack.html" },
+    { "source": "/joycon2027/faq", "destination": "/joycon2027/faq.html" },
+    { "source": "/joycon2027/contact", "destination": "/joycon2027/contact.html" },
     { "source": "/gramarcy/(.*)", "destination": "/gramarcy/$1" },
     { "source": "/gramarcyhole", "destination": "/gramarcyhole.html" },
     {

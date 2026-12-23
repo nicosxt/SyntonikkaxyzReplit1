@@ -22,7 +22,6 @@ const Services = lazy(() => import("@/pages/Services"));
 const Info = lazy(() => import("@/pages/Info"));
 const Resume = lazy(() => import("@/pages/Resume"));
 const PlatformerPage = lazy(() => import("@/pages/PlatformerPage"));
-const JoyCon2026 = lazy(() => import("@/pages/JoyCon2026"));
 const Projects = lazy(() => import("@/pages/Projects"));
 const Gardyn = lazy(() => import("@/pages/Gardyn"));
 
@@ -96,16 +95,6 @@ export default function App() {
   const [location] = useLocation();
   if (location.replace(/\/$/, "") === "/gramarcyhydroponics") {
     return <Suspense fallback={<div style={{height:"100dvh",background:"#354969"}} />}><Gardyn /></Suspense>;
-  }
-  // JoyCon is a standalone fullscreen experience: no site nav or sky background.
-  // The old address still works and forwards to the new one.
-  if (location === "/joycon2026") return <Redirect to="/joycon2027" replace />;
-  if (location === "/joycon2027") {
-    return (
-      <Suspense fallback={<div className="fixed inset-0" style={{ background: "#4cc2f4" }} />}>
-        <JoyCon2026 />
-      </Suspense>
-    );
   }
   return <Router />;
 }

@@ -18,7 +18,7 @@ const projects: Project[] = [
     alt: "Isometric night room with a fridge, a hydroponic tower garden by the window and a cat.",
   },
   {
-    href: "/joycon2027",
+    href: "/joycon2027/",
     title: "JoyCon 2027",
     note: "Event experience",
     image: "/images/projects/joycon2027.jpg",

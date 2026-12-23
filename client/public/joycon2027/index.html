@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JoyCon · San Francisco · January 16 to 17, 2027</title>
+<meta name="description" content="For two days in January, San Francisco becomes a playground. A festival of joy and human connection, January 16 to 17, 2027.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JoyCon">
+<meta property="og:title" content="JoyCon · San Francisco becomes a playground">
+<meta property="og:description" content="A two day festival of joy and human connection. January 16 to 17, 2027.">
+<meta property="og:image" content="https://syntonikka.xyz/joycon2027/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="JoyCon, January 16 to 17, 2027, San Francisco. A stained glass ferris wheel over the city.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f79c09">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="island/images/island.webp" type="image/webp">
+<link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@300;400;500;600;700&family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+
+  <!-- JOY SORT TEASER -->
+  <section class="section joy-teaser" aria-labelledby="jt-h">
+    <div class="wrap jt">
+      <div class="jt__mag" id="mag-home" aria-hidden="true"></div>
+      <div>
+        <p class="eyebrow">Sixty seconds</p>
+        <h2 id="jt-h">What joy are you missing?</h2>
+        <p class="lede">Six quick questions. You'll get your type of joy, the rides made for it, and a ticket with your name on it to share.</p>
+        <a class='btn btn--gold btn--big' href='/joycon2027/joy'>Find your joy</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- HERO: the interactive island (island/ is Nico Shi's build, served untouched) -->
+  <section class="island-hero" id="island" aria-labelledby="hero-h">
+    <h1 class="sr-only" id="hero-h">JoyCon, a festival of joy in San Francisco</h1>
+    <iframe src="island/" title="JoyCon island map. Tap a ride to see what it is." allow="fullscreen" allowfullscreen></iframe>
+  </section>
+
+  <!-- INTRO STRIP -->
+  <section class="intro-strip" aria-label="When and where">
+    <div class="wrap">
+      <p class="promise">For two days in January, San Francisco becomes a playground.</p>
+      <p class="when">January 16 to 17, 2027 &nbsp;<span aria-hidden="true">✦</span>&nbsp; San Francisco</p>
+      <p class="countdown" id="countdown" hidden></p>
+      <div class="hero__actions hero__actions--stage">
+        <span data-cta="btn--big btn--ticket"></span>
+        <a class="joy-bubble" href="/joycon2027/joy"><span class="joy-bubble__text">Find your joy</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="flagline" aria-hidden="true"></div>
+
+  <!-- WHAT IS THIS -->
+  <section class="section center" id="what" aria-labelledby="what-h">
+    <div class="wrap narrow">
+      <p class="eyebrow">What is this?</p>
+      <h2 id="what-h">A theme park made of <span style="color:var(--bridge)">people.</span></h2>
+      <p class="lede reveal" style="margin-left:auto;margin-right:auto">For one weekend, San Francisco turns into a playground of experiences that bring you back to your presence, your intuition, and maybe even your childhood self.</p>
+      <p class="lede reveal" style="margin-left:auto;margin-right:auto">We call each experience a ride. Each ride is a recipe for connection. Some rides are built by us. Many are made by the people who come.</p>
+    </div>
+  </section>
+
+  <!-- LETTER: the why -->
+  <section class="section letter-sec" aria-labelledby="letter-h">
+    <div class="wrap">
+      <h2 id="letter-h" class="sr-only">A letter from Mike and Cyan</h2>
+      <div class="mail" id="mail">
+        <div class="env" aria-hidden="true">
+          <span class="env__inside"></span>
+          <span class="env__front"></span>
+          <span class="env__flap"><span class="env__flap-out"></span><span class="env__flap-in"></span></span>
+        </div>
+        <button class="mail__open" type="button" aria-expanded="false" aria-controls="letter"><span>Tap to open</span></button>
+      <article class="letter" id="letter">
+        <svg class="rstamp" viewBox="0 0 220 220" role="img" aria-label="Rubber stamp: Jan 16, San Francisco">
+          <defs>
+            <filter id="rstamp-wear" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.6 1.55" result="holes"/><feComposite in="SourceGraphic" in2="holes" operator="in"/></filter>
+            <path id="rstamp-top" d="M52 110 a58 58 0 0 1 116 0"/>
+            <path id="rstamp-bot" d="M36 110 a74 74 0 0 0 148 0"/>
+          </defs>
+          <g filter="url(#rstamp-wear)" fill="currentColor">
+            <path fill-rule="evenodd" d="M210.0,110.0 L202.9,115.2 L209.4,121.2 L201.7,125.6 L207.5,132.3 L199.4,135.7 L204.4,143.0 L195.9,145.6 L200.1,153.4 L191.4,155.0 L194.7,163.2 L185.8,163.8 L188.2,172.3 L179.3,172.0 L180.7,180.7 L172.0,179.3 L172.3,188.2 L163.8,185.8 L163.2,194.7 L155.0,191.4 L153.4,200.1 L145.6,195.9 L143.0,204.4 L135.7,199.4 L132.3,207.5 L125.6,201.7 L121.2,209.4 L115.2,202.9 L110.0,210.0 L104.8,202.9 L98.8,209.4 L94.4,201.7 L87.7,207.5 L84.3,199.4 L77.0,204.4 L74.4,195.9 L66.6,200.1 L65.0,191.4 L56.8,194.7 L56.2,185.8 L47.7,188.2 L48.0,179.3 L39.3,180.7 L40.7,172.0 L31.8,172.3 L34.2,163.8 L25.3,163.2 L28.6,155.0 L19.9,153.4 L24.1,145.6 L15.6,143.0 L20.6,135.7 L12.5,132.3 L18.3,125.6 L10.6,121.2 L17.1,115.2 L10.0,110.0 L17.1,104.8 L10.6,98.8 L18.3,94.4 L12.5,87.7 L20.6,84.3 L15.6,77.0 L24.1,74.4 L19.9,66.6 L28.6,65.0 L25.3,56.8 L34.2,56.2 L31.8,47.7 L40.7,48.0 L39.3,39.3 L48.0,40.7 L47.7,31.8 L56.2,34.2 L56.8,25.3 L65.0,28.6 L66.6,19.9 L74.4,24.1 L77.0,15.6 L84.3,20.6 L87.7,12.5 L94.4,18.3 L98.8,10.6 L104.8,17.1 L110.0,10.0 L115.2,17.1 L121.2,10.6 L125.6,18.3 L132.3,12.5 L135.7,20.6 L143.0,15.6 L145.6,24.1 L153.4,19.9 L155.0,28.6 L163.2,25.3 L163.8,34.2 L172.3,31.8 L172.0,40.7 L180.7,39.3 L179.3,48.0 L188.2,47.7 L185.8,56.2 L194.7,56.8 L191.4,65.0 L200.1,66.6 L195.9,74.4 L204.4,77.0 L199.4,84.3 L207.5,87.7 L201.7,94.4 L209.4,98.8 L202.9,104.8 Z M110 24 a86 86 0 1 0 0.01 0 Z"/>
+            <circle cx="110" cy="110" r="80" fill="none" stroke="currentColor" stroke-width="3"/>
+            <circle cx="110" cy="110" r="46" fill="none" stroke="currentColor" stroke-width="4"/>
+            <text font-family="Agrave Pro, sans-serif" font-weight="700" font-size="21" letter-spacing="2" text-anchor="middle"><textPath href="#rstamp-top" startOffset="50%">JAN 16</textPath></text>
+            <text font-family="Agrave Pro, sans-serif" font-weight="700" font-size="17" letter-spacing="1.6" text-anchor="middle"><textPath href="#rstamp-bot" startOffset="50%">SAN FRANCISCO</textPath></text>
+            <polygon points="110.0,82.0 117.1,102.3 138.5,102.7 121.4,115.7 127.6,136.3 110.0,124.0 92.4,136.3 98.6,115.7 81.5,102.7 102.9,102.3"/>
+            <polygon points="44.0,106.0 45.5,110.0 49.7,110.1 46.4,112.8 47.5,116.9 44.0,114.5 40.5,116.9 41.6,112.8 38.3,110.1 42.5,110.0"/><polygon points="176.0,106.0 177.5,110.0 181.7,110.1 178.4,112.8 179.5,116.9 176.0,114.5 172.5,116.9 173.6,112.8 170.3,110.1 174.5,110.0"/>
+          </g>
+        </svg>
+        <p class="letter__dear">Dear friend,</p>
+        <p>JoyCon is a festival that Cyan and I have been dreaming about for years. For a few days in January 2027, San Francisco becomes a playground of experiences that bring you back to your presence, your intuition, and maybe even into your childhood self.</p>
+        <p>We've prototyped dozens of experiences and are excited to share them with you: stonefruit omakases, Joy Safaris with no map and no phone, Magic Glasses dinners, even a Living Funeral. Each experience is a ride. Each ride is a recipe for connection. Some rides are ours. Many will be made by the people who come (you!).</p>
+        <p>JoyCon is an experiment. We're testing whether people are excited about a theme park for connection.</p>
+        <div class="letter__sign">
+          <p class="with">With joy and onwards,</p>
+          <p class="letter__sig">Mike <span>"Wonka"</span> Wang<br>&amp; Cyan <span>"Poppins"</span> Banister</p>
+        </div>
+      </article>
+        <div class="mail__sparks" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROTOTYPED RIDES -->
+  <!-- PROOF OF JOY -->
+  <section class="section proof" aria-labelledby="proof-h">
+    <div class="wrap">
+      <div class="proof__head">
+        <h2 id="proof-h">Proof of Joy.</h2>
+        <p class="proof__sub">Rides we've prototyped, made at home from the <a href="https://cookbookforconnection.com/" target="_blank" rel="noopener">Cookbook for Connection</a></p>
+      </div>
+    </div>
+    <div class="flagline flagline--proof" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="fridge__hint">Drag anything around. Crack open a fortune cookie.</p>
+    </div>
+    <div class="fridge" id="fridge" aria-label="Photos, notes and fortunes from rides we've run"></div>
+    <div class="wrap">
+      <div class="proof__end hero__actions--stage">
+        <span data-cta="btn--big btn--ticket"></span>
+        <p class="joy-bubble joy-bubble--say"><span class="joy-bubble__text">Your turn.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="flagline" aria-hidden="true"></div>
+
+  <!-- TWO DAYS -->
+  <section class="section days" aria-labelledby="days-h">
+    <div class="wrap">
+      <div class="center"><p class="eyebrow">Two days, two doors</p><h2 id="days-h">Fill up. Then give it away.</h2></div>
+    </div>
+    <div class="facade2 facade2--wonder" style="aspect-ratio:2156 / 1060">
+      <span class="door-burst door-burst--sat" style="left:13.298%;top:28.713%;width:23.280%;height:47.352%" aria-hidden="true"></span>
+      <span class="door-burst door-burst--sun" style="left:63.391%;top:28.713%;width:23.280%;height:47.352%" aria-hidden="true"></span>
+      <img class="facade2__base" src="assets/img/doors/base.webp?v=14" alt="" width="2156" height="1060" decoding="async">
+      <a class="door4 door4--sat door4--hinge-left" href="/joycon2027/weekend#saturday" style="left:13.298%;top:28.713%;width:23.280%;height:47.352%" aria-label="Saturday, January 16: Find the joy within. Open the door to see Saturday.">
+        <span class="door4__way" style="--way:url(/joycon2027/assets/img/doors/sat-way.webp?v=5)" aria-hidden="true"><span class="door4__light"></span><span class="door4__sparks"></span></span>
+        <span class="door4__leaf" style="--leaf:url(/joycon2027/assets/img/doors/sat-leaf.webp?v=5)">
+          <span class="door4__content">
+            <span class="door4__sign"><span>SAT. 01.16</span></span>
+            <span class="door4__title">Find the joy within</span>
+            <span class="door4__text">One group, a historic church in North Beach, and a day of rides built around specific kinds of joy. Then out into the city with no map and no phone, and a concert at SF Foundry to close the day.</span>
+          </span>
+        </span>
+      </a>
+      <a class="door4 door4--sun door4--hinge-right" href="/joycon2027/weekend#sunday" style="left:63.391%;top:28.713%;width:23.280%;height:47.352%" aria-label="Sunday, January 17: Give it away. Open the door to see Sunday.">
+        <span class="door4__way" style="--way:url(/joycon2027/assets/img/doors/sun-way.webp?v=5)" aria-hidden="true"><span class="door4__light"></span><span class="door4__sparks"></span></span>
+        <span class="door4__leaf" style="--leaf:url(/joycon2027/assets/img/doors/sun-leaf.webp?v=5)">
+          <span class="door4__content">
+            <span class="door4__sign"><span>SUN. 01.17</span></span>
+            <span class="door4__title">Give it away</span>
+            <span class="door4__text">Teams spread across San Francisco and run the rides they dreamed up. Anyone can host. Then we all meet at SF Foundry for the closing ceremony and tea rave.</span>
+          </span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section class="finale" id="finale" aria-labelledby="fin-h">
+    <div class="wrap wishrow">
+      <div class="wishrow__copy">
+        <p class="eyebrow">A small ritual before you go</p>
+        <h2 id="fin-h">Make a wish for the weekend.</h2>
+        <p class="lede">What joy do you want to find? Write it on the paper and tick it into the genie lantern. Then blow out the candles below. We never see it. It's just yours.</p>
+        <p class="wish__count" id="wish-count" aria-live="polite"></p>
+        <div class="finale__cta">
+          <h3 class="finale__come">Come play.</h3>
+          <p style="margin:0 0 18px">January 16 to 17, 2027. San Francisco.</p>
+          <span data-cta="btn--big btn--ticket"></span>
+        </div>
+      </div>
+      <div class="wishrow__desk">
+        <form class="wishpaper is-empty" id="wish" autocomplete="off">
+          <label class="sr-only" for="wish-text">Your wish</label>
+          <textarea class="wishpaper__text" id="wish-text" maxlength="160" rows="5" placeholder="I want to laugh with strangers" required></textarea>
+          <span class="wishpaper__caret" aria-hidden="true"></span>
+          <button class="wishpaper__check" type="submit" aria-label="Drop the wish into the genie lantern">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <defs>
+                <filter id="wobble-ink" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter>
+                <clipPath id="wobble-clip"><path d="M33 7 C47 5 59 16 58 32 C57 48 46 59 31 58 C16 57 6 47 7 32 C8 17 19 8 33 7 Z"/></clipPath>
+              </defs>
+              <g filter="url(#wobble-ink)">
+                <path class="chk__shade" d="M35 9 C49 9 60 19 59 35 C58 50 47 60 32 60 C17 60 8 50 9 35 C10 22 20 10 35 9 Z"/>
+                <path class="chk__fill" d="M33 7 C47 5 59 16 58 32 C57 48 46 59 31 58 C16 57 6 47 7 32 C8 17 19 8 33 7 Z"/>
+                <g clip-path="url(#wobble-clip)" class="chk__hatch"><path d="M4 22 L30 4 M4 34 L46 4 M4 46 L58 8 M8 58 L60 20 M20 62 L62 32 M34 62 L62 44"/></g>
+                <path class="chk__ink" d="M32 6.5 C47 4.5 60 15 59 32 C58.5 49 46 60 30.5 59 C15 58 5.5 47 6.5 31.5 C7.5 16 18 8 32 6.5 Z"/>
+                <path class="chk__ink chk__ink--2" d="M35 8 C49 8 58 19 57.5 33 C57 48 45 58 31 57.5 C18 57 9 46.5 8.5 33 C8 20 20 9 35 8 Z"/>
+                <path class="chk__tick-ink" d="M17 33.5 C21 37 24.5 41 27 45.5 C33 34.5 41 24 49.5 17"/>
+                <path class="chk__tick" d="M17 33.5 C21 37 24.5 41 27 45.5 C33 34.5 41 24 49.5 17"/>
+              </g>
+            </svg>
+          </button>
+        </form>
+        
+        <div class="wishbox" id="wishbox">
+          <img class="wishsmoke-img" src="assets/img/lantern-smoke.webp?v=2" alt="" aria-hidden="true" width="852" height="1137" loading="lazy" decoding="async">
+          <img class="wishbox__img" src="assets/img/genie-lantern.webp?v=1" alt="A genie lantern" width="760" height="566" loading="lazy" decoding="async">
+          <img class="wishbox__front" src="assets/img/genie-lantern.webp?v=1" alt="" aria-hidden="true" width="760" height="566" decoding="async">
+        </div>
+      </div>
+    </div>
+    <div class="cake cake--big" id="cake">
+      <div class="cake__window">
+        <div class="cake__stage">
+          <img class="cake__art" src="assets/img/cake.webp?v=9" alt="A huge birthday cake with candles that spell JOY CON" width="2048" height="1157" decoding="async">
+          <div class="cake__candles" id="cake-candles"></div>
+        </div>
+      </div>
+      <p class="cake__hint" id="cake-hint">Move across the candles to blow them out.</p>
+    </div>
+  </section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="data/site.js"></script>
+<script src="data/schedule.js"></script>
+<script src="data/proof.js"></script>
+<script src="data/people.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
+<script src="assets/fridge.js"></script>
+<script src="assets/magnifier.js"></script>
+<script src="assets/letter.js"></script>
+<script src="assets/cake.js"></script>
+<script src="assets/clouds.js"></script>
+<script src="assets/floaters.js"></script>
+<script src="assets/tilt.js"></script>
+</body>
+</html>
