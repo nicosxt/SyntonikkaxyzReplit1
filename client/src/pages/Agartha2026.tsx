@@ -28,7 +28,9 @@ function WebsiteAnimation({ index }: { index: number }) {
   const active = playing ?? !reducedMotion;
   const path = `${root}/animations/agartha-website-0${index}`;
   return <figure>
-    <img src={active ? `${path}.gif` : `${path}-still.webp`} alt={`Agartha website motion study ${index}`} loading="lazy" className="w-full h-auto rounded-sm" />
+    {active
+      ? <video src={`${path}.mp4`} poster={`${path}-still.webp`} aria-label={`Agartha website motion study ${index}`} autoPlay loop muted playsInline className="w-full h-auto rounded-sm" />
+      : <img src={`${path}-still.webp`} alt={`Agartha website motion study ${index}`} loading="lazy" className="w-full h-auto rounded-sm" />}
     <figcaption className="mt-3 flex justify-between gap-4 text-small text-muted-foreground">
       <span>Website motion study {index}</span>
       <button type="button" onClick={() => setPlaying(!active)} aria-label={`${active ? 'Pause' : 'Play'} website motion study ${index}`} className="underline underline-offset-4">{active ? 'Pause' : 'Play'}</button>

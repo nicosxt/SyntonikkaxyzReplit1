@@ -21,7 +21,9 @@ function AnimationPreview({ animation }: { animation: (typeof animations)[number
   const base = `${assetRoot}/animations/${animation.file}`;
   return (
     <figure>
-      <img src={active ? `${base}.gif` : `${base}-still.webp`} alt={`${animation.title} — Edge City website animation`} width={960} height={602} loading="lazy" className="w-full h-auto rounded-sm" />
+      {active
+        ? <video src={`${base}.mp4`} poster={`${base}-still.webp`} aria-label={`${animation.title} — Edge City website animation`} width={960} height={602} autoPlay loop muted playsInline className="w-full h-auto rounded-sm" />
+        : <img src={`${base}-still.webp`} alt={`${animation.title} — Edge City website animation`} width={960} height={602} loading="lazy" className="w-full h-auto rounded-sm" />}
       <figcaption className="mt-4 flex items-start justify-between gap-4">
         <div><h3 className="text-subhead">{animation.title}</h3><p className="mt-1 text-small text-muted-foreground">{animation.description}</p></div>
         <button type="button" onClick={() => setPlaying(!active)} aria-label={`${active ? 'Pause' : 'Play'} ${animation.title} animation`} className="shrink-0 text-small underline underline-offset-4 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{active ? 'Pause' : 'Play'}</button>
