@@ -41,6 +41,8 @@
     { "source": "/joycon2027/contact", "destination": "/joycon2027/contact.html" },
     { "source": "/gramarcy/(.*)", "destination": "/gramarcy/$1" },
     { "source": "/gramarcyhole", "destination": "/gramarcyhole.html" },
+    { "source": "/brand/edgecity2026", "destination": "/brand/edgecity2026/index.html" },
+    { "source": "/brand/edgecity2026/", "destination": "/brand/edgecity2026/index.html" },
     {
       "source": "/gallery/(.*)",
       "destination": "/gallery/$1"
