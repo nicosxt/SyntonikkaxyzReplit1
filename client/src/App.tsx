@@ -1,9 +1,10 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { Switch, Route, Redirect, useLocation } from "wouter";
 import Navigation from "@/components/Navigation";
 import StarfieldBackground from "@/components/StarfieldBackground";
 import CreationHero from "@/components/CreationHero";
 import Home from "@/pages/Home";
+import { preloadable } from "@/lib/preloadable";
 import cloudsBg from "@assets/sky-clouds-washed.jpeg";
 
 // Everything except the landing page is split into its own chunk, so the first
@@ -14,20 +15,29 @@ const AgarthaCaseStudy = lazy(() => import("@/pages/AgarthaCaseStudy"));
 const Agartha2026 = lazy(() => import("@/pages/Agartha2026"));
 const Chrysalis = lazy(() => import("@/pages/Chrysalis"));
 const BrandingCaseStudy = lazy(() => import("@/pages/BrandingCaseStudy"));
-const Galleries = lazy(() => import("@/pages/Galleries"));
+const Galleries = preloadable(() => import("@/pages/Galleries"));
 const GalleryDetail = lazy(() => import("@/pages/Galleries").then(m => ({ default: m.GalleryDetail })));
 const GameDetail = lazy(() => import("@/pages/Games").then(m => ({ default: m.GameDetail })));
 const VideoDetail = lazy(() => import("@/pages/Videos"));
 const Services = lazy(() => import("@/pages/Services"));
-const Info = lazy(() => import("@/pages/Info"));
-const Resume = lazy(() => import("@/pages/Resume"));
+const Info = preloadable(() => import("@/pages/Info"));
+const Resume = preloadable(() => import("@/pages/Resume"));
 const PlatformerPage = lazy(() => import("@/pages/PlatformerPage"));
-const Projects = lazy(() => import("@/pages/Projects"));
+const Projects = preloadable(() => import("@/pages/Projects"));
 const Gardyn = lazy(() => import("@/pages/Gardyn"));
+
+// The menu tabs, downloaded in the background once the first page is up.
+const menuPages = [Projects, Galleries, Info, Resume];
 
 function Router() {
   const [location] = useLocation();
-  const hasLanding = ["/", "/projects", "/playground", "/info"].includes(location);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => menuPages.forEach(page => page.preload()), 800);
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  const hasLanding = ["/", "/projects", "/playground", "/info"].includes(location) || location.startsWith("/playground/");
 
   return (
     <div
@@ -47,7 +57,7 @@ function Router() {
       <div className="min-h-screen bg-transparent transition-colors duration-300 relative z-10">
         {hasLanding && <CreationHero />}
         <Navigation hasLanding={hasLanding} />
-        <main className={location === "/" ? "" : hasLanding ? "pt-20 px-[3vw] pb-8" : "pt-20 px-4 pb-8"}>
+        <main className={location === "/" ? "" : hasLanding ? "min-h-[calc(100vh+5rem)] pt-20 px-[3vw] pb-8" : "pt-20 px-4 pb-8"}>
           <Suspense fallback={null}>
           <Switch>
             <Route path="/" component={Home} />
@@ -66,7 +76,7 @@ function Router() {
             <Route path="/services" component={Services} />
             <Route path="/galleries/:id" component={GalleryDetail} />
             <Route path="/projects" component={Projects} />
-            <Route path="/playground" component={Galleries} />
+            <Route path="/playground/:category?" component={Galleries} />
             <Route path="/galleries"><Redirect to="/playground" /></Route>
             <Route path="/games/reel2023"><Redirect to="/videos/game-reel-2023" /></Route>
             <Route path="/games/:slug" component={GameDetail} />

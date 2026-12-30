@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link } from "wouter";
+import { useEffect } from "react";
+import { Link, Redirect } from "wouter";
 import { ArrowLeft, ArrowUpRight, Layers } from "lucide-react";
 import { galleryItems, type GalleryItem } from "@/data/gallery";
 import visualArt from "@/data/visualArt.json";
@@ -9,6 +9,10 @@ import { merchStories, merchStorySource } from "@/data/merchStories";
 import merchStoryImages from "@/data/merchStoryImages.json";
 
 const categories = ["All", "Visual Art", "Games", "Merch", "Videos", "IRL"] as const;
+
+// Each category has its own shareable address, e.g. /playground/visual-art.
+const categorySlug = (name: string) => name.toLowerCase().replace(/\s+/g, "-");
+const categoryPath = (name: string) => name === "All" ? "/playground" : `/playground/${categorySlug(name)}`;
 
 type Artwork = GalleryItem & { description?: string; source?: string; sourceLabel?: string };
 
@@ -68,8 +72,21 @@ const collectionItems = [
   { id: "agartha-2023", title: "Agartha 2023", category: "Visual Art", thumbnail: "/images/case-studies/agartha/agartha-cover-thumbnail.jpg", images: [{ src: "/images/case-studies/agartha/agartha-cover-thumbnail.jpg", alt: "Agartha 2023" }], href: "/case-studies/agartha" },
 ].sort((a, b) => collectionRank(a.id) - collectionRank(b.id));
 
-export default function Playground() {
-  const [category, setCategory] = useState<(typeof categories)[number]>("All");
+export default function Playground({ params }: { params?: { category?: string } }) {
+  const slug = params?.category?.toLowerCase();
+  const matched = slug ? categories.find(name => name !== "All" && categorySlug(name) === slug) : "All";
+  const category = matched ?? "All";
+
+  useEffect(() => {
+    if (category === "All") return;
+    const previous = document.title;
+    document.title = `${category} — Nico Shi`;
+    return () => { document.title = previous; };
+  }, [category]);
+
+  // Unknown categories fall back to the full collection.
+  if (!matched) return <Redirect to="/playground" />;
+
   const items = collectionItems.filter((item) => category === "All" || item.category === category);
 
   return (
@@ -79,12 +96,12 @@ export default function Playground() {
       </header>
 
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-black/15 dark:border-white/15 pb-5 mb-5">
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Filter collection by category">
+        <nav className="flex flex-wrap gap-2" aria-label="Playground categories">
           {categories.map((name) => (
-            <button
+            <Link
               key={name}
-              onClick={() => setCategory(name)}
-              aria-pressed={category === name}
+              href={categoryPath(name)}
+              aria-current={category === name ? "page" : undefined}
               className={`rounded-full px-4 py-2 text-small transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 ${
                 category === name
                   ? "bg-gray-900 text-white dark:bg-white dark:text-black"
@@ -92,9 +109,9 @@ export default function Playground() {
               }`}
             >
               {name}
-            </button>
+            </Link>
           ))}
-        </div>
+        </nav>
         <p className="text-small text-gray-500 dark:text-gray-400" aria-live="polite">{items.length} {items.length === 1 ? "entry" : "entries"}</p>
       </div>
 
