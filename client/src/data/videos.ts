@@ -10,6 +10,8 @@ interface VideoProject {
   source?: string;
   description?: string;
   content?: ContentBlock[];
+  /** Self-hosted films shown in place of the cover, above the original post. */
+  films?: { title: string; src: string; poster: string; width: number; height: number }[];
   /** Playground card opens the video directly instead of a detail page. */
   linkOut?: boolean;
 }
@@ -49,10 +51,15 @@ export const videoProjects: VideoProject[] = [
   },
   {
     slug: 'edge-esmeralda-trailer',
-    title: 'Edge Esmeralda Trailer',
+    title: 'Edge City Shorts',
     cover: '/images/videos/edge-esmeralda-trailer/edge-esmeralda-trailer-cover.jpg',
     video: 'https://x.com/ethereum/status/1927026215744889233',
     platform: 'x',
-    description: 'A glimpse of Edge Esmeralda: a gathering of builders exploring technology, art, science, and new ways of living together. Shared by Ethereum, the trailer introduces a pop-up city dedicated to prototyping human flourishing.',
+    description: 'A series of three short films produced for Edge City, including a trailer for its collaboration with Long Journey.\nMusic, editing, copywriting and visual composition by Nico Shi.',
+    films: [
+      { title: 'Edge Esmeralda', src: '/images/videos/edge-esmeralda-trailer/edge-esmeralda.mp4', poster: '/images/videos/edge-esmeralda-trailer/edge-esmeralda-poster.webp', width: 1920, height: 1080 },
+      { title: 'The best way to build the future is to live in it', src: '/images/videos/edge-esmeralda-trailer/to-build-the-future.mp4', poster: '/images/videos/edge-esmeralda-trailer/to-build-the-future-poster.webp', width: 2048, height: 1148 },
+      { title: 'Long Journey x Edge City', src: '/images/videos/edge-esmeralda-trailer/long-journey-edge-city.mp4', poster: '/images/videos/edge-esmeralda-trailer/long-journey-edge-city-poster.webp', width: 1920, height: 1080 },
+    ],
   },
 ];

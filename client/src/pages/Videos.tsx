@@ -22,8 +22,14 @@ export default function VideoDetail({ params }: { params: { slug: string } }) {
         <p className="text-label uppercase tracking-[0.2em] text-gray-500 dark:text-gray-400 mb-4">Videos</p>
         <h1 className="text-title font-light text-gray-800 dark:text-white">{project.title}</h1>
       </header>
-      <img src={project.cover} alt={`${project.title} — cover artwork`} decoding="async" className="w-full h-auto rounded-sm" />
-      {project.description && <p className="w-full mt-10 text-body text-gray-600 dark:text-gray-300">{project.description}</p>}
+      {!project.films && <img src={project.cover} alt={`${project.title} — cover artwork`} decoding="async" className="w-full h-auto rounded-sm" />}
+      {project.description && <p className="w-full mt-10 whitespace-pre-line text-body text-gray-600 dark:text-gray-300">{project.description}</p>}
+      {project.films?.map(film => (
+        <figure key={film.src} className="mt-12">
+          <video src={film.src} poster={film.poster} width={film.width} height={film.height} controls playsInline preload="none" aria-label={film.title} className="block w-full h-auto rounded-sm bg-black" />
+          <figcaption className="mt-3 text-small text-gray-500 dark:text-gray-400">{film.title}</figcaption>
+        </figure>
+      ))}
       {project.content ? (
         <div className="w-full mx-auto mt-10"><FramerContent blocks={project.content} title={project.title} /></div>
       ) : (
